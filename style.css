@@ -1,0 +1,303 @@
+/* --- GLOBAL STYLES & VARIABLES --- */
+:root {
+    --hot-pink: #e91e63; /* Main brand pink */
+    --light-pink: #fce4ec; /* Background pink */
+    --dark-pink: #ad1457; /* Text pink */
+    --white: #ffffff;
+    --yellow: #ffeb3b; /* For the crown/accents */
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: var(--light-pink);
+    color: var(--dark-pink);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+/* --- HEADER --- */
+header {
+    background-color: var(--white);
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 15px rgba(233, 30, 99, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo-container {
+    text-align: center;
+}
+
+.logo-text {
+    font-family: 'Great Vibes', cursive;
+    font-size: 2.5rem;
+    color: var(--dark-pink);
+    line-height: 1;
+}
+
+.logo-sub {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.8rem;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--dark-pink);
+    font-weight: 700;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--dark-pink);
+    font-weight: 700;
+    margin-left: 20px;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: var(--hot-pink);
+}
+
+/* --- HERO SECTION --- */
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+    position: relative;
+    background: linear-gradient(135deg, #fff 0%, var(--light-pink) 100%);
+}
+
+.hero h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 900;
+    font-size: 3.5rem;
+    color: var(--hot-pink);
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 0px var(--white);
+}
+
+.hero h2 {
+    font-family: 'Pacifico', cursive;
+    font-size: 2rem;
+    color: var(--dark-pink);
+    margin-bottom: 20px;
+}
+
+.discount-badge {
+    background-color: var(--hot-pink);
+    color: var(--white);
+    display: inline-block;
+    padding: 20px 50px;
+    border-radius: 50px;
+    font-size: 4rem;
+    font-weight: 900;
+    transform: rotate(-5deg);
+    box-shadow: 5px 5px 0px var(--dark-pink);
+    margin: 20px 0;
+    border: 4px solid var(--white);
+}
+
+/* Countdown Timer Styles */
+.countdown-container {
+    margin: 20px auto;
+    max-width: 400px;
+}
+
+.countdown-container p {
+    font-weight: 700;
+    color: var(--dark-pink);
+    margin-bottom: 10px;
+}
+
+.countdown {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.time-box {
+    background: var(--white);
+    padding: 10px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    min-width: 60px;
+}
+
+.time-box span {
+    font-size: 1.5rem;
+    font-weight: 900;
+    color: var(--hot-pink);
+}
+
+.time-box small {
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    font-weight: bold;
+    color: var(--dark-pink);
+}
+
+.urgency-text {
+    margin-bottom: 20px; 
+    font-weight: bold; 
+    font-size: 1.2rem;
+}
+
+.cta-button {
+    display: inline-block;
+    background-color: var(--dark-pink);
+    color: var(--white);
+    padding: 15px 40px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 1.2rem;
+    margin-top: 20px;
+    transition: transform 0.2s, background 0.2s;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.cta-button:hover {
+    background-color: var(--hot-pink);
+    transform: scale(1.05);
+}
+
+/* --- FEATURES --- */
+.features {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 40px 20px;
+    background-color: var(--white);
+    text-align: center;
+    flex-wrap: wrap;
+}
+
+.feature-item {
+    flex: 1;
+    min-width: 250px;
+    padding: 20px;
+}
+
+.feature-icon {
+    font-size: 2.5rem;
+    color: var(--hot-pink);
+    margin-bottom: 15px;
+}
+
+.feature-item h3 {
+    text-transform: uppercase;
+    font-size: 1rem;
+    letter-spacing: 2px;
+    color: var(--dark-pink);
+}
+
+/* --- PRODUCT SHOWCASE --- */
+.showcase {
+    padding: 60px 5%;
+    text-align: center;
+}
+
+.showcase h2 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 3rem;
+    color: var(--hot-pink);
+    margin-bottom: 10px;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.product-card {
+    background: var(--white);
+    border-radius: 15px;
+    padding: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    transition: transform 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(233, 30, 99, 0.2);
+}
+
+.product-image {
+    width: 100%;
+    height: 300px;
+    background-color: #f0f0f0;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ccc;
+    margin-bottom: 15px;
+    background-size: cover;
+    background-position: center;
+}
+
+.price {
+    font-weight: 700;
+    color: var(--hot-pink);
+    font-size: 1.2rem;
+}
+
+.price s {
+    color: #999;
+    font-size: 0.9rem;
+    margin-right: 5px;
+}
+
+/* --- FOOTER --- */
+footer {
+    background-color: var(--dark-pink);
+    color: var(--white);
+    text-align: center;
+    padding: 40px 20px;
+    margin-top: 40px;
+}
+
+.footer-logo {
+    font-family: 'Great Vibes', cursive;
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.socials {
+    margin: 20px 0;
+}
+
+.socials span {
+    margin: 0 10px;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+.copyright {
+    font-size: 0.8rem; 
+    opacity: 0.7; 
+    margin-top: 20px;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+    .hero h1 { font-size: 2rem; }
+    .hero h2 { font-size: 1.5rem; }
+    .discount-badge { font-size: 2.5rem; padding: 15px 30px; }
+    header { flex-direction: column; gap: 15px; }
+    nav a { margin: 0 10px; font-size: 0.8rem; }
+}
